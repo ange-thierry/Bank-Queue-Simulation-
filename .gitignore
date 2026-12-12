@@ -1,0 +1,8 @@
+# Build output
+*.exe
+*.o
+*.obj
+main
+
+# Runtime data: contains real account details and plain-text passwords
+accounts.txt
